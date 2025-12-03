@@ -1,7 +1,7 @@
-package com.comp301.a08dungeon.model;
+package com.comp301.a09dungeon.model;
 
-import com.comp301.a08dungeon.model.board.Posn;
-import com.comp301.a08dungeon.model.pieces.Piece;
+import com.comp301.a09dungeon.model.board.Posn;
+import com.comp301.a09dungeon.model.pieces.Piece;
 
 public interface Model extends Subject {
   int getWidth();
@@ -30,6 +30,8 @@ public interface Model extends Subject {
   void moveLeft();
 
   void moveRight();
+
+  void addObserver(Observer o);
 
   enum STATUS {
     END_GAME,

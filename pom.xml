@@ -74,7 +74,7 @@
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.5</version>
                 <configuration>
-                    <mainClass>com.comp301.a08dungeon.Main</mainClass>
+                    <mainClass>com.comp301.a09dungeon.Main</mainClass>
                 </configuration>
             </plugin>
 
@@ -93,7 +93,7 @@
                             <archive>
                                 <manifest>
                                     <mainClass>
-                                        com.comp301.a08dungeon.Main
+                                        com.comp301.a09dungeon.Main
                                     </mainClass>
                                 </manifest>
                             </archive>

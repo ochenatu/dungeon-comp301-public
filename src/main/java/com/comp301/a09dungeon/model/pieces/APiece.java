@@ -1,6 +1,6 @@
-package com.comp301.a08dungeon.model.pieces;
+package com.comp301.a09dungeon.model.pieces;
 
-import com.comp301.a08dungeon.model.board.Posn;
+import com.comp301.a09dungeon.model.board.Posn;
 
 public abstract class APiece implements Piece {
   private final String name;

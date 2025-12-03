@@ -1,4 +1,4 @@
-package com.comp301.a08dungeon.model.pieces;
+package com.comp301.a09dungeon.model.pieces;
 
 public class CollisionResult {
   private final int points;

@@ -1,4 +1,4 @@
-package com.comp301.a08dungeon.controller;
+package com.comp301.a09dungeon.controller;
 
 public interface Controller {
   void moveUp();

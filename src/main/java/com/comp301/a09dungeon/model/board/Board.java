@@ -1,7 +1,7 @@
-package com.comp301.a08dungeon.model.board;
+package com.comp301.a09dungeon.model.board;
 
-import com.comp301.a08dungeon.model.pieces.CollisionResult;
-import com.comp301.a08dungeon.model.pieces.Piece;
+import com.comp301.a09dungeon.model.pieces.CollisionResult;
+import com.comp301.a09dungeon.model.pieces.Piece;
 
 /** Defines the public operations on the game board. */
 public interface Board {

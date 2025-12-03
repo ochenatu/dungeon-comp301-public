@@ -1,4 +1,4 @@
-package com.comp301.a08dungeon.model.board;
+package com.comp301.a09dungeon.model.board;
 
 public class Posn {
   private final int row;
