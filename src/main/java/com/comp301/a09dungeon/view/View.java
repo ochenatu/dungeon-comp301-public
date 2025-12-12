@@ -35,7 +35,6 @@ public class View implements FXComponent, Observer {
   private final Image blackRookWall = new Image("black-rook.png");
   private final Image whiteQueenExit = new Image("white-queen.png");
 
-
   public View(Controller c, Model model) {
     this.controller = c;
     this.model = model;
@@ -53,7 +52,9 @@ public class View implements FXComponent, Observer {
     level = new Text("Level: 0");
     status = new Text("Status: END_GAME");
 
-    topPanel.getChildren().addAll(new Text("Chess: The Dungeon Crawler"), info, new Text(""), level, score, status);
+    topPanel
+        .getChildren()
+        .addAll(new Text("Chess: The Dungeon Crawler"), info, new Text(""), level, score, status);
     topPanel.setAlignment(Pos.CENTER);
     borderPane.setTop(topPanel);
 
@@ -85,13 +86,13 @@ public class View implements FXComponent, Observer {
 
     update();
 
-    BackgroundImage background = new BackgroundImage(
+    BackgroundImage background =
+        new BackgroundImage(
             new Image("chess-background.jpg"),
             BackgroundRepeat.NO_REPEAT,
             BackgroundRepeat.NO_REPEAT,
             BackgroundPosition.CENTER,
-            new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, true, true)
-    );
+            new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, true, true));
 
     borderPane.setBackground(new Background(background));
 
@@ -149,10 +150,10 @@ public class View implements FXComponent, Observer {
 
         switch (piece) {
           case null -> {}
-          case Hero hero -> piecesRect.setFill(Color.rgb(0,0,255,0.6));
-          case Enemy enemy -> piecesRect.setFill(Color.rgb(255,0,0,0.6));
-          case Treasure treasure -> piecesRect.setFill(Color.rgb(255,215,0,0.6));
-          case Exit exit -> piecesRect.setFill(Color.rgb(0,255,0,0.6));
+          case Hero hero -> piecesRect.setFill(Color.rgb(0, 0, 255, 0.6));
+          case Enemy enemy -> piecesRect.setFill(Color.rgb(255, 0, 0, 0.6));
+          case Treasure treasure -> piecesRect.setFill(Color.rgb(255, 215, 0, 0.6));
+          case Exit exit -> piecesRect.setFill(Color.rgb(0, 255, 0, 0.6));
           default -> {}
         }
 

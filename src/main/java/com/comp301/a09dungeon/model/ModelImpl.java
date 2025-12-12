@@ -7,7 +7,6 @@ import com.comp301.a09dungeon.model.pieces.CollisionResult;
 import com.comp301.a09dungeon.model.pieces.Piece;
 import com.comp301.a09dungeon.model.Observer;
 
-
 import java.util.*;
 
 public class ModelImpl implements Model {

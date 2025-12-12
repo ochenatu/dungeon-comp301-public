@@ -10,7 +10,6 @@ import javafx.scene.Scene;
 import javafx.scene.layout.BorderPane;
 import javafx.stage.Stage;
 
-
 public class AppLauncher extends Application {
   @Override
   public void start(Stage stage) {
@@ -29,13 +28,14 @@ public class AppLauncher extends Application {
     borderPane.setCenter(title.render());
     model.addObserver(v);
 
-    model.addObserver(() -> {
-      if (model.getStatus() == Model.STATUS.IN_PROGRESS) {
-        borderPane.setCenter(v.render());
-      } else {
-        borderPane.setCenter(title.render());
-      }
-    });
+    model.addObserver(
+        () -> {
+          if (model.getStatus() == Model.STATUS.IN_PROGRESS) {
+            borderPane.setCenter(v.render());
+          } else {
+            borderPane.setCenter(title.render());
+          }
+        });
 
     stage.setResizable(false);
     stage.setMinWidth(800);
